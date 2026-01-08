@@ -22,3 +22,11 @@ Non-goals:
 
 Design:
 Minimal, spacious, quiet.
+
+Daily Interaction:
+- Required: perception slider (did today register?)
+- Optional: attention sink
+- Optional: memory trace (can be empty)
+
+Principle:
+Silence is a valid response.
